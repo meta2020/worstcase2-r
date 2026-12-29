@@ -1,0 +1,47 @@
+\begin{table}[!h]
+\centering
+\caption{\label{tab:eg1-common}Example 1 (full NMA): worst-case bounds by the marginal publication probability $p$ common to all designs. Design-specific $\tau_d$ by ML, $\rho_w=0$, $K=2000$. $\max|b|$: worst-case bound of the asymptotic bias (the bounds are symmetric, $\min b=-\max b$); WCB: bias-adjusted range [estimate $-\max b$, estimate $-\min b$]; 95\% CI: WCB widened by $\pm1.96$ SE of the estimate (log odds ratio).}
+\centering
+\fontsize{8}{10}\selectfont
+\begin{tabular}[t]{lccc}
+\toprule
+\multicolumn{1}{c}{ } & \multicolumn{3}{c}{Simulation-based} \\
+\cmidrule(l{3pt}r{3pt}){2-4}
+$p$ & $\max|b|$ & WCB & 95\% CI\\
+\midrule
+\addlinespace[0.5em]
+\multicolumn{4}{l}{\textbf{$\theta^{AB}$ (estimate 0.658)}}\\
+\hspace{1em}0.9 & 0.084 & {}[0.574, 0.742] & {}[0.382, 0.933]\\
+\hspace{1em}0.8 & 0.151 & {}[0.507, 0.808] & {}[0.315, 1.000]\\
+\hspace{1em}0.7 & 0.214 & {}[0.443, 0.872] & {}[0.252, 1.064]\\
+\hspace{1em}0.6 & 0.278 & {}[0.380, 0.935] & {}[0.188, 1.127]\\
+\hspace{1em}0.5 & 0.344 & {}[0.314, 1.002] & {}[0.122, 1.193]\\
+\hspace{1em}0.4 & 0.417 & {}[0.241, 1.074] & {}[0.049, 1.266]\\
+\hspace{1em}0.3 & 0.500 & {}[0.158, 1.157] & {}[-0.034, 1.349]\\
+\hspace{1em}0.2 & 0.604 & {}[0.054, 1.261] & {}[-0.138, 1.453]\\
+\hspace{1em}0.1 & 0.756 & {}[-0.099, 1.414] & {}[-0.291, 1.606]\\
+\addlinespace[0.5em]
+\multicolumn{4}{l}{\textbf{$\theta^{AC}$ (estimate 0.603)}}\\
+\hspace{1em}0.9 & 0.097 & {}[0.507, 0.700] & {}[0.308, 0.899]\\
+\hspace{1em}0.8 & 0.174 & {}[0.430, 0.777] & {}[0.231, 0.976]\\
+\hspace{1em}0.7 & 0.247 & {}[0.357, 0.850] & {}[0.158, 1.049]\\
+\hspace{1em}0.6 & 0.320 & {}[0.284, 0.923] & {}[0.085, 1.122]\\
+\hspace{1em}0.5 & 0.396 & {}[0.207, 0.999] & {}[0.008, 1.199]\\
+\hspace{1em}0.4 & 0.479 & {}[0.124, 1.083] & {}[-0.075, 1.282]\\
+\hspace{1em}0.3 & 0.575 & {}[0.028, 1.179] & {}[-0.171, 1.378]\\
+\hspace{1em}0.2 & 0.695 & {}[-0.091, 1.298] & {}[-0.291, 1.497]\\
+\hspace{1em}0.1 & 0.871 & {}[-0.267, 1.474] & {}[-0.467, 1.673]\\
+\addlinespace[0.5em]
+\multicolumn{4}{l}{\textbf{$\theta^{BC}$ (estimate -0.054)}}\\
+\hspace{1em}0.9 & 0.109 & {}[-0.163, 0.055] & {}[-0.394, 0.286]\\
+\hspace{1em}0.8 & 0.195 & {}[-0.249, 0.141] & {}[-0.481, 0.372]\\
+\hspace{1em}0.7 & 0.277 & {}[-0.331, 0.223] & {}[-0.562, 0.454]\\
+\hspace{1em}0.6 & 0.359 & {}[-0.413, 0.305] & {}[-0.644, 0.536]\\
+\hspace{1em}0.5 & 0.445 & {}[-0.499, 0.391] & {}[-0.730, 0.622]\\
+\hspace{1em}0.4 & 0.539 & {}[-0.593, 0.485] & {}[-0.824, 0.716]\\
+\hspace{1em}0.3 & 0.646 & {}[-0.701, 0.592] & {}[-0.932, 0.823]\\
+\hspace{1em}0.2 & 0.781 & {}[-0.835, 0.727] & {}[-1.066, 0.958]\\
+\hspace{1em}0.1 & 0.979 & {}[-1.033, 0.925] & {}[-1.264, 1.156]\\
+\bottomrule
+\end{tabular}
+\end{table}

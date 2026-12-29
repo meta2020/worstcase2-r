@@ -1,0 +1,74 @@
+TE,seTE,design,treat1,treat2,studlab,TRT1,TRT2,z,rate,Study Number,narms
+0.2715427,0.1325076,1,A,B,1,placebo,bupropion SR,1,0.333333333,203,2
+0.1103332,0.1146443,1,A,B,2,placebo,bupropion SR,0,0.333333333,205,2
+0.1652994,0.1178499,1,A,B,3,placebo,bupropion SR,0,0.333333333,212,2
+0.3358892,0.159288,2,A,C,4,placebo,citalopram,1,0.8,85A,2
+0.3790019,0.1123227,2,A,C,5,placebo,citalopram,1,0.8,91206,2
+0.1742657,0.1743961,2,A,C,6,placebo,citalopram,1,0.8,86141,2
+0.2173459,0.1794728,2,A,C,7,placebo,citalopram,1,0.8,89303,2
+0.0066264,0.1472176,2,A,C,8,placebo,citalopram,0,0.8,89306,2
+0.3977942,0.131093,3,A,D,9,placebo,duloxetine,1,0.75,HMAT-B,2
+0.4870858,0.1284407,3,A,D,10,placebo,duloxetine,1,0.75,HMAY-A,2
+0.4243098,0.1292178,3,A,D,11,placebo,duloxetine,1,0.75,HMBH-A,2
+0.2437737,0.1229588,3,A,D,12,placebo,duloxetine,1,0.75,HMBH-B,2
+0.2736024,0.1890455,3,A,D,13,placebo,duloxetine,1,0.75,HMAQ-A,2
+0.2195651,0.1236338,3,A,D,14,placebo,duloxetine,1,0.75,HMAY-B,2
+0.0663832,0.1620159,3,A,D,15,placebo,duloxetine,0,0.75,HMAQ-B,2
+0.204499,0.1310151,3,A,D,16,placebo,duloxetine,0,0.75,HMAT-A,2
+0.2787711,0.1035074,4,A,E,17,placebo,escitalopram,1,0.75,99001,2
+0.3140545,0.1144804,4,A,E,18,placebo,escitalopram,1,0.75,99003,2
+0.4762382,0.1134438,4,A,E,19,placebo,escitalopram,1,0.75,SCT-MD-01,2
+0.1453935,0.1269146,4,A,E,20,placebo,escitalopram,0,0.75,SCT-MD-02,2
+0.7702243,0.3063701,5,A,F,21,placebo,fluoxetine,1,1,19,2
+0.2721216,0.1084808,5,A,F,22,placebo,fluoxetine,1,1,27,2
+0.3655864,0.1561895,5,A,F,23,placebo,fluoxetine,1,1,62 (moderate),2
+0.1180624,0.1453017,5,A,F,24,placebo,fluoxetine,1,1,62 (mild),2
+-0.2082325,0.3126727,5,A,F,25,placebo,fluoxetine,1,1,25,2
+0.6570727,0.22978,6,A,G,26,placebo,mirtazapine,0,0.6,003-020/3220,2
+0.7346137,0.2204361,6,A,G,27,placebo,mirtazapine,1,0.6,003-002,2
+0.6072609,0.2056916,6,A,G,28,placebo,mirtazapine,1,0.6,003-022/3220,2
+0.4742241,0.2049088,6,A,G,29,placebo,mirtazapine,1,0.6,003-023/3220,2
+0.5268903,0.2056192,6,A,G,30,placebo,mirtazapine,1,0.6,003-024/3220,2
+0.2343729,0.1795598,6,A,G,31,placebo,mirtazapine,1,0.6,85027,2
+0.1976222,0.2113441,6,A,G,32,placebo,mirtazapine,1,0.6,84023,2
+0.254148,0.2083517,6,A,G,33,placebo,mirtazapine,0,0.6,003-021/3220,2
+0.1448935,0.2111012,6,A,G,34,placebo,mirtazapine,0,0.6,003-003,2
+-0.2747475,0.2177361,6,A,G,35,placebo,mirtazapine,0,0.6,003-008,2
+0.4637128,0.2149076,7,A,H,36,placebo,nefazodone,1,0.666666667,03AOA-003,2
+0.3783634,0.1631805,7,A,H,37,placebo,nefazodone,1,0.666666667,03AOA-004B,2
+0.3899649,0.1518269,7,A,H,38,placebo,nefazodone,1,0.666666667,CN104-005,2
+0.1484453,0.159346,7,A,H,39,placebo,nefazodone,1,0.666666667,CN104-006,2
+0.1114961,0.2138671,7,A,H,40,placebo,nefazodone,0,0.666666667,030A2-007,2
+0.0709174,0.1617454,7,A,H,41,placebo,nefazodone,0,0.666666667,03AOA-004A,2
+0.5734214,0.2002189,8,A,I,42,placebo,paroxetine,1,0.625,02-001,2
+0.5902355,0.2444405,8,A,I,43,placebo,paroxetine,1,0.625,02-002,2
+0.8395159,0.2572312,8,A,I,44,placebo,paroxetine,1,0.625,02-004,2
+0.6427158,0.2354977,8,A,I,45,placebo,paroxetine,1,0.625,03-001,2
+0.4812097,0.2359282,8,A,I,46,placebo,paroxetine,1,0.625,03-004,2
+0.6058415,0.2260609,8,A,I,47,placebo,paroxetine,1,0.625,03-005,2
+0.7784628,0.2382492,8,A,I,48,placebo,paroxetine,1,0.625,03-006,2
+0.2566561,0.224549,8,A,I,49,placebo,paroxetine,1,0.625,03-002,2
+0.0055391,0.2223752,8,A,I,50,placebo,paroxetine,0,0.625,03-003,2
+0.2484467,0.2471605,8,A,I,51,placebo,paroxetine,1,0.625,02-003,2
+0.3658727,0.2911844,8,A,I,52,placebo,paroxetine,0,0.625,01-001,2
+0.3772091,0.4041653,8,A,I,53,placebo,paroxetine,0,0.625,7,2
+0.163615,0.15148,8,A,I,54,placebo,paroxetine,0,0.625,9,2
+0.2826948,0.29977,8,A,I,55,placebo,paroxetine,0,0.625,UK-06,2
+0.501093,0.3175503,8,A,I,56,placebo,paroxetine,1,0.625,UK-09,2
+0.368845,0.3938921,8,A,I,57,placebo,paroxetine,0,0.625,UK-12,2
+0.3746463,0.1392549,9,A,J,58,placebo,paroxetine CR,1,1,487,2
+0.286,0.1127551,9,A,J,59,placebo,paroxetine CR,1,1,448 & 449,2
+0.3283027,0.1196923,10,A,K,60,placebo,sertraline,1,0.4,104,2
+0.2720957,0.1247663,10,A,K,61,placebo,sertraline,1,0.4,103,2
+0.1211724,0.1645668,10,A,K,62,placebo,sertraline,0,0.4,315,2
+0.19708,0.2407849,10,A,K,63,placebo,sertraline,0,0.4,101,2
+0.2473338,0.2053447,10,A,K,64,placebo,sertraline,0,0.4,310,2
+0.4756994,0.1247038,11,A,L,65,placebo,venlafaxine,1,0.833333333,600A-203,2
+0.5787581,0.2117928,11,A,L,66,placebo,venlafaxine,1,0.833333333,600A-206,2
+0.6085268,0.1725341,11,A,L,67,placebo,venlafaxine,1,0.833333333,600A-301,2
+0.4535774,0.1716489,11,A,L,68,placebo,venlafaxine,1,0.833333333,600A-302,2
+0.1126633,0.1649074,11,A,L,69,placebo,venlafaxine,0,0.833333333,600A-303,2
+0.2266648,0.1419875,11,A,L,70,placebo,venlafaxine,1,0.833333333,600A-313,2
+0.5027412,0.1532319,12,A,M,71,placebo,venlafaxine XR,1,0.666666667,208,2
+0.5315622,0.1474331,12,A,M,72,placebo,venlafaxine XR,1,0.666666667,209,2
+0.1871638,0.1370741,12,A,M,73,placebo,venlafaxine XR,0,0.666666667,367,2

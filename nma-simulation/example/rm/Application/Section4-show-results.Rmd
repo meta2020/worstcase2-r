@@ -1,0 +1,102 @@
+---
+title: "Section 4"
+author: "Yi"
+date: "`r Sys.Date()`"
+output: html_document
+---
+
+```{r setup, include=FALSE}
+knitr::opts_chunk$set(echo = TRUE)
+rm(list = ls())
+library(tidyr)
+library(dplyr)
+library(netmeta)
+library(mnormt)
+source("nma.mle.nopb.R")
+load("net-for-plot.Rdata")
+load("embrace.Rdata")
+```
+
+## Example 1
+
+```{r}
+rdata = read.csv("example-data/eg1-antiplatlet.csv")
+net.pw = pairwise(
+  treat = list(t1, t2, t3),
+  event = list(r1, r2, r3),
+  n = list(n1, n2, n3),
+  data = rdata,
+  sm = "OR"
+)
+data = net.pw[,c("TE","seTE","design","narms","treat1","treat2","studlab")]
+data1 = data[!(data$design==4&data$treat1=="B"&data$treat2=="C"),]
+# write.csv(data1, "anadata/eg1.csv", row.names = F, na="")
+
+## ESTIMATE WITHOUT PB
+nma.mle1.1 = nma.3arm.nopb(
+  data=data1, common.tau=T, rho = 0, init.value = NA) 
+nma.mle1.2 = nma.3arm.nopb(
+  data=data1, common.tau=F, rho = 0, init.value = NA) 
+
+par.est = round(rbind(nma.mle1.2$par, c(nma.mle1.1$par, rep(nma.mle1.1$par[3],3))),6)%>% as.data.frame()
+# write.csv(par.est, "anadata/eg1-par.csv", row.names = F)
+
+## EMBRACE
+# embrace1 = myEM3(rep(0.1, 19),data1, rho_w=0, tol=1e-4, maxit=50)  
+
+par.est
+embrace1
+```
+
+## Example 2
+
+```{r}
+rdata = read.csv("example-data/eg2-cipriani.csv")
+rdata = rdata[(rdata$z==1),]
+net.pw = pairwise(
+  treat = list(t1, t2),
+  event = list(r1, r2),
+  n = list(n1, n2),
+  data = rdata,
+  sm = "OR"
+)
+data2 = net.pw[,c("TE","seTE","design","narms","treat1","treat2","studlab","z","rate")]
+# write.csv(data2, "anadata/eg2.csv", row.names = F, na="")
+
+## ESTIMATES WITHOUT PB
+nma.mle2.1 = nma.pairwise.nopb(
+  data=data2, common.tau=T, init.value = NA) 
+nma.mle2.2 = nma.pairwise.nopb(
+  data=data2, common.tau=F, init.value = NA) 
+
+par.est = round(rbind(nma.mle2.2$par, c(nma.mle2.1$par, rep(nma.mle2.1$par[3],2))),6)%>% as.data.frame()
+# write.csv(par.est, "anadata/eg2-par.csv", row.names = F)
+
+## EMBRACE
+# embrace2 = myEM2(rep(0.1, 14),data2, tol=1e-4, maxit=50)  ## REVISED MYEM
+
+par.est
+embrace2
+```
+
+## Example 3
+
+```{r}
+rdata = read.csv("example-data/eg3-turner.csv")
+data3 = rdata[rdata$z==1,c("TE","seTE","design","narms","treat1","treat2","studlab","z","rate")]
+# write.csv(data3, "anadata/eg3.csv", row.names = F)
+
+## ESTIMATES WITHOUT PB
+nma.mle3.1 = nma.star.nopb(
+  data=data3, common.tau = T, init.value = NA)
+
+par.est = round(nma.mle3.1$par,6)%>%t()%>% as.data.frame()
+# write.csv(par.est, "anadata/eg3-par.csv", row.names = F)
+
+## NING2017
+data3.I = data3[data3$treat2=="I",]
+# embrace3 = CopasLikeSelection(y=data3.I$TE, s=data3.I$seTE, tol=1e-4, maxit=50)  ## REVISED MYEM
+
+par.est
+embrace3
+```

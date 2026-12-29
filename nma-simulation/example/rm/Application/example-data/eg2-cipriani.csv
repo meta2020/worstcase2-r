@@ -1,0 +1,96 @@
+﻿study,r1,n1,r2,n2,t1,t2,design,narms,treat1,treat2,z,rate
+CL3-20098-023,74,138,63,137,B,A,1,2,paroxetine,placebo,1,0.744680851
+CAGO178A2303 (NCT00463242),91,168,61,166,B,A,1,2,paroxetine,placebo,0,0.744680851
+Loo2002 (CL2-014),81,147,63,139,B,A,1,2,paroxetine,placebo,1,0.744680851
+"Goldstein2004a (HMAT - Study Group A, ID#4091)",38,89,24,90,B,A,1,2,paroxetine,placebo,1,0.744680851
+"Goldstein2004b (HMAT  - Study Group B, ID#4091)",34,87,27,89,B,A,1,2,paroxetine,placebo,1,0.744680851
+Detke2004 (HMAY Study Group A),63,86,41,93,B,A,1,2,paroxetine,placebo,1,0.744680851
+Perahia2006 (HMAY - Study Group B),59,97,51,99,B,A,1,2,paroxetine,placebo,1,0.744680851
+Higuchi2009,78,148,56,146,B,A,1,2,paroxetine,placebo,1,0.744680851
+Hirayasu2011b,64,121,45,124,B,A,1,2,paroxetine,placebo,1,0.744680851
+PAR 01 001 (GSK & FDA),11,25,8,25,B,A,1,2,paroxetine,placebo,1,0.744680851
+PAR 279 MDUK,12,19,5,10,B,A,1,2,paroxetine,placebo,0,0.744680851
+"Dunbar1993a (Claghorn1992, Rickels1989, Rickels1992, PAR 02-001 - FDA)",27,55,16,56,B,A,1,2,paroxetine,placebo,1,0.744680851
+"Dunbar1993b  (Claghorn1992, PAR 02-002 - FDA)",15,36,8,36,B,A,1,2,paroxetine,placebo,1,0.744680851
+"Dunbar1993c  (Smith1992, PAR 02-003 - FDA)",13,39,10,38,B,A,1,2,paroxetine,placebo,1,0.744680851
+Feighner1993a (Feighner 1989c PAR 03 001 - FDA),20,40,5,40,B,A,1,2,paroxetine,placebo,1,0.744680851
+Feighner1993b (Cohn1990 Cohn1992 PAR 03 002 - FDA),9,40,6,40,B,A,1,2,paroxetine,placebo,1,0.744680851
+Feighner1993c (PAR 03 003 - FDA),17,41,14,42,B,A,1,2,paroxetine,placebo,1,0.744680851
+Feighner1993d (Shrivastava1992 PAR 03 004 - FDA),16,40,9,40,B,A,1,2,paroxetine,placebo,1,0.744680851
+Feighner1993e (Peselow1989 PAR 03 005 - FDA),16,40,12,42,B,A,1,2,paroxetine,placebo,1,0.744680851
+Feighner1993f (Fabre1992 PAR 03 006 - FDA),12,40,3,40,B,A,1,2,paroxetine,placebo,1,0.744680851
+29060 07 001,5,13,4,12,B,A,1,2,paroxetine,placebo,0,0.744680851
+"Dunbar1993d (Kiev1992, PAR 02-004 - FDA)",15,40,7,41,B,A,1,2,paroxetine,placebo,1,0.744680851
+Miller1989 (MDUK/29060/III/82/006 (PAR-274) PAR UK 06 - FDA),3,22,5,25,B,A,1,2,paroxetine,placebo,1,0.744680851
+Dunner1992 (PAR 29060.09),135,316,20,53,B,A,1,2,paroxetine,placebo,1,0.744680851
+MY-1042/BRL-029060/CPMS-251,56,125,44,129,B,A,1,2,paroxetine,placebo,0,0.744680851
+Edwards1989 (MD/PAR/009 PAR-276),7,21,3,21,B,A,1,2,paroxetine,placebo,1,0.744680851
+Golden2002a (29060/448),106,212,42,103,B,A,1,2,paroxetine,placebo,1,0.744680851
+Golden2002b (29060/449),117,220,47,110,B,A,1,2,paroxetine,placebo,1,0.744680851
+Rapaport2003 (PAR487),142,210,56,109,B,A,1,2,paroxetine,placebo,1,0.744680851
+Kramer1998,33,72,20,70,B,A,1,2,paroxetine,placebo,1,0.744680851
+Jefferson2000 (29060/785),43,103,36,105,B,A,1,2,paroxetine,placebo,1,0.744680851
+Trivedi2004 (29060/810),91,154,72,149,B,A,1,2,paroxetine,placebo,1,0.744680851
+NKD20006 (NCT00048204),57,125,59,125,B,A,1,2,paroxetine,placebo,0,0.744680851
+Rapaport2009 (BRL-29060/874) (NCT00067444),100,177,71,180,B,A,1,2,paroxetine,placebo,1,0.744680851
+Katz2004,11,28,6,25,B,A,1,2,paroxetine,placebo,1,0.744680851
+Dimidjian2006,25,100,12,53,B,A,1,2,paroxetine,placebo,1,0.744680851
+"Higuchi2011 (PCR112810, NCT00866294)",146,244,78,172,B,A,1,2,paroxetine,placebo,1,0.744680851
+Learned2012b Study2 (NCT00420641),136,166,97,156,B,A,1,2,paroxetine,placebo,1,0.744680851
+MY-1008/BRL-029060/2/CPMS-076,,4,,4,B,A,1,2,paroxetine,placebo,0,0.744680851
+Keller2006a (Study059) (NCT00035009),,154,,155,B,A,1,2,paroxetine,placebo,0,0.744680851
+Keller2006b (Study061) (NCT00035295),,143,,145,B,A,1,2,paroxetine,placebo,0,0.744680851
+Keller2006c (Study062) (NCT00048607),105,164,76,161,B,A,1,2,paroxetine,placebo,1,0.744680851
+Griebel2012b (Study DF15879) (NCT00361491),54,80,40,79,B,A,1,2,paroxetine,placebo,1,0.744680851
+MDUK/26090/III/83/007,,4,,3,B,A,1,2,paroxetine,placebo,0,0.744680851
+M/2020/0046 (Study 046),156,265,136,257,B,A,1,2,paroxetine,placebo,0,0.744680851
+M/2020/0047 (Study 047),128,262,108,254,B,A,1,2,paroxetine,placebo,0,0.744680851
+VEN XR 367 (FDA),35,81,40,83,B,A,1,2,paroxetine,placebo,0,0.744680851
+CL3-20098-024,89,148,91,158,C,A,2,2,fluoxetine,placebo,1,0.657894737
+Coleman2001 (AK1A4007),83,154,73,152,C,A,2,2,fluoxetine,placebo,1,0.657894737
+WELL AK1A4006,88,155,78,154,C,A,2,2,fluoxetine,placebo,0,0.657894737
+Goldstein2002 (HMAQ - Study Group A),15,33,24,70,C,A,2,2,fluoxetine,placebo,1,0.657894737
+Study F1J-MC-HMAQ - Study Group B (starting page in the pdf document: 147),15,37,28,75,C,A,2,2,fluoxetine,placebo,0,0.657894737
+Kasper2005a (Study 99024),61,164,85,180,C,A,2,2,fluoxetine,placebo,1,0.657894737
+Study 19 (FDA) (Fabre1985),6,22,3,25,C,A,2,2,fluoxetine,placebo,0,0.657894737
+Study 25 (FDA) (Rickels1986),5,18,7,24,C,A,2,2,fluoxetine,placebo,0,0.657894737
+Study 62a (FDA) - MILD depression (Dunlop1990),114,316,21,56,C,A,2,2,fluoxetine,placebo,0,0.657894737
+Study 62b (FDA) - MODERATE depression,104,308,11,48,C,A,2,2,fluoxetine,placebo,0,0.657894737
+Cohn1985a,38,54,12,58,C,A,2,2,fluoxetine,placebo,1,0.657894737
+Stark1985 (Study 27 - FDA),73,185,44,169,C,A,2,2,fluoxetine,placebo,1,0.657894737
+Byerley1988,14,32,4,29,C,A,2,2,fluoxetine,placebo,1,0.657894737
+Feighner1989a,15,62,9,59,C,A,2,2,fluoxetine,placebo,1,0.657894737
+Heiligenstein1994,25,46,17,43,C,A,2,2,fluoxetine,placebo,1,0.657894737
+Lam1995,23,36,13,32,C,A,2,2,fluoxetine,placebo,1,0.657894737
+Tollefson1995,125,335,91,336,C,A,2,2,fluoxetine,placebo,1,0.657894737
+Sramek1995,14,72,10,72,C,A,2,2,fluoxetine,placebo,1,0.657894737
+Corrigan2000  ,17,35,9,35,C,A,2,2,fluoxetine,placebo,1,0.657894737
+McGrath2000,25,49,12,52,C,A,2,2,fluoxetine,placebo,1,0.657894737
+LopezRodriguez2004,6,10,3,10,C,A,2,2,fluoxetine,placebo,1,0.657894737
+Hunter2010 (Study 1),,14,,14,C,A,2,2,fluoxetine,placebo,0,0.657894737
+NCT01808612,55,253,72,260,C,A,2,2,fluoxetine,placebo,0,0.657894737
+Fava2005,15,47,15,43,C,A,2,2,fluoxetine,placebo,1,0.657894737
+Bjerkenstedt2005  ,20,57,23,58,C,A,2,2,fluoxetine,placebo,1,0.657894737
+Moreno2005,11,20,11,26,C,A,2,2,fluoxetine,placebo,1,0.657894737
+003-048,80,210,24,72,C,A,2,2,fluoxetine,placebo,0,0.657894737
+CN104-054  (FDA),,,,,C,A,2,2,fluoxetine,placebo,0,0.657894737
+Bosc1997a (Study 014 - Andreoli2002),72,127,43,128,C,A,2,2,fluoxetine,placebo,1,0.657894737
+Clayton2003 (Study 050),79,150,63,150,C,A,2,2,fluoxetine,placebo,1,0.657894737
+PZ/111,47,108,43,105,C,A,2,2,fluoxetine,placebo,0,0.657894737
+Rudolph1999,52,103,41,98,C,A,2,2,fluoxetine,placebo,1,0.657894737
+Silverstone1999,67,121,48,119,C,A,2,2,fluoxetine,placebo,1,0.657894737
+Schatzberg2006a,37,100,40,96,C,A,2,2,fluoxetine,placebo,1,0.657894737
+Nemeroff2007,45,104,37,102,C,A,2,2,fluoxetine,placebo,1,0.657894737
+Sheehan2009a,35,99,35,95,C,A,2,2,fluoxetine,placebo,1,0.657894737
+FDA 244 (EMD 68 843-009),30,89,35,95,C,A,2,2,fluoxetine,placebo,0,0.657894737
+FDA 245 (EMD 68 843-010),43,92,42,99,C,A,2,2,fluoxetine,placebo,0,0.657894737
+Fava2002,57,92,64,96,C,B,3,2,fluoxetine,paroxetine,1,0.8
+Tignol1993 (29060/087),54,87,53,89,C,B,3,2,fluoxetine,paroxetine,1,0.8
+Schoene1993 (Geretsegger1994 MY1021/BRC),8,52,19,54,C,B,3,2,fluoxetine,paroxetine,1,0.8
+Ontiveros1994 (MY-0144/BRL 29060/1/CPMS-135 (PAR135)),35,62,41,60,C,B,3,2,fluoxetine,paroxetine,1,0.8
+DeWilde1993,26,50,25,49,C,B,3,2,fluoxetine,paroxetine,1,0.8
+Gagiano1993,27,45,30,45,C,B,3,2,fluoxetine,paroxetine,1,0.8
+29060/356,32,70,33,68,C,B,3,2,fluoxetine,paroxetine,0,0.8
+Bakish1997,,9,,12,C,B,3,2,fluoxetine,paroxetine,0,0.8
+Chouinard1999 (29060/131),67,101,67,102,C,B,3,2,fluoxetine,paroxetine,1,0.8
+Cassano2002 (29060/421),35,119,50,123,C,B,3,2,fluoxetine,paroxetine,1,0.8

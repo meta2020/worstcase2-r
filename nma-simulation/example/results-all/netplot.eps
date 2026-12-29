@@ -1,0 +1,751 @@
+%!PS-Adobe-3.0 EPSF-3.0
+%%DocumentNeededResources: font Helvetica
+%%+ font Helvetica-Bold
+%%+ font Helvetica-Oblique
+%%+ font Helvetica-BoldOblique
+%%+ font Symbol
+%%Title: R Graphics Output
+%%Creator: R Software
+%%Pages: (atend)
+%%BoundingBox: 0 0 648 648
+%%EndComments
+%%BeginProlog
+/bp  { gs sRGB gs } def
+% begin .ps.prolog
+/gs  { gsave } bind def
+/gr  { grestore } bind def
+/ep  { showpage gr gr } bind def
+/m   { moveto } bind def
+/l  { rlineto } bind def
+/np  { newpath } bind def
+/cp  { closepath } bind def
+/f   { fill } bind def
+/o   { stroke } bind def
+/c   { newpath 0 360 arc } bind def
+/r   { 4 2 roll moveto 1 copy 3 -1 roll exch 0 exch rlineto 0 rlineto -1 mul 0 exch rlineto closepath } bind def
+/p1  { stroke } bind def
+/p2  { gsave bg fill grestore newpath } bind def
+/p3  { gsave bg fill grestore stroke } bind def
+/p6  { gsave bg eofill grestore newpath } bind def
+/p7  { gsave bg eofill grestore stroke } bind def
+/t   { 5 -2 roll moveto gsave rotate
+       1 index stringwidth pop
+       mul neg 0 rmoveto show grestore } bind def
+/ta  { 4 -2 roll moveto gsave rotate show } bind def
+/tb  { 2 -1 roll 0 rmoveto show } bind def
+/cl  { grestore gsave newpath 3 index 3 index moveto 1 index
+       4 -1 roll lineto  exch 1 index lineto lineto
+       closepath clip newpath } bind def
+/rgb { setrgbcolor } bind def
+/s   { scalefont setfont } bind def
+% end   .ps.prolog
+/sRGB { [ /CIEBasedABC
+          << /DecodeLMN
+               [ { dup 0.03928 le
+                        {12.92321 div}
+                        {0.055 add 1.055 div 2.4 exp }
+                     ifelse
+                 } bind dup dup
+               ]
+             /MatrixLMN [0.412457 0.212673 0.019334
+                         0.357576 0.715152 0.119192
+                         0.180437 0.072175 0.950301]
+             /WhitePoint [0.9505 1.0 1.0890]
+           >>
+         ] setcolorspace } bind def
+/srgb { setcolor } bind def
+% begin encoding
+/WinAnsiEncoding [
+ /.notdef /.notdef /.notdef /.notdef /.notdef /.notdef /.notdef /.notdef
+ /.notdef /.notdef /.notdef /.notdef /.notdef /.notdef /.notdef /.notdef
+ /.notdef /.notdef /.notdef /.notdef /.notdef /.notdef /.notdef /.notdef
+ /.notdef /.notdef /.notdef /.notdef /.notdef /.notdef /.notdef /.notdef
+ /space /exclam /quotedbl /numbersign /dollar /percent /ampersand /quoteright
+ /parenleft /parenright /asterisk /plus /comma /minus /period /slash
+ /zero /one /two /three /four /five /six /seven
+ /eight /nine /colon /semicolon /less /equal /greater /question
+ /at /A /B /C /D /E /F /G
+ /H /I /J /K /L /M /N /O
+ /P /Q /R /S /T /U /V /W
+ /X /Y /Z /bracketleft /backslash /bracketright /asciicircum /underscore
+ /grave /a /b /c /d /e /f /g
+ /h /i /j /k /l /m /n /o
+ /p /q /r /s /t /u /v /w
+ /x /y /z /braceleft /bar /braceright /asciitilde /.notdef
+ /Euro /.notdef /quotesinglbase /florin /quotedblbase /ellipsis /dagger /daggerdbl
+ /circumflex /perthousand /Scaron /guilsinglleft /OE /.notdef /Zcaron /.notdef
+ /.notdef /quoteleft /quoteright /quotedblleft /quotedblright /bullet /endash /emdash
+ /tilde /trademark /scaron /guilsinglright /oe /.notdef /zcaron /Ydieresis
+ /space /exclamdown /cent /sterling /currency /yen /brokenbar /section
+ /dieresis /copyright /ordfeminine /guillemotleft /logicalnot /hyphen /registered /macron
+ /degree /plusminus /twosuperior /threesuperior /acute /mu /paragraph /periodcentered
+ /cedilla /onesuperior /ordmasculine /guillemotright /onequarter /onehalf /threequarters /questiondown
+ /Agrave /Aacute /Acircumflex /Atilde /Adieresis /Aring /AE /Ccedilla
+ /Egrave /Eacute /Ecircumflex /Edieresis /Igrave /Iacute /Icircumflex /Idieresis
+ /Eth /Ntilde /Ograve /Oacute /Ocircumflex /Otilde /Odieresis /multiply
+ /Oslash /Ugrave /Uacute /Ucircumflex /Udieresis /Yacute /Thorn /germandbls
+ /agrave /aacute /acircumflex /atilde /adieresis /aring /ae /ccedilla
+ /egrave /eacute /ecircumflex /edieresis /igrave /iacute /icircumflex /idieresis
+ /eth /ntilde /ograve /oacute /ocircumflex /otilde /odieresis /divide
+ /oslash /ugrave /uacute /ucircumflex /udieresis /yacute /thorn /ydieresis
+]
+ def
+% end encoding
+%%IncludeResource: font Helvetica
+/Helvetica findfont
+dup length dict begin
+  {1 index /FID ne {def} {pop pop} ifelse} forall
+  /Encoding WinAnsiEncoding def
+  currentdict
+  end
+/Font1 exch definefont pop
+%%IncludeResource: font Helvetica-Bold
+/Helvetica-Bold findfont
+dup length dict begin
+  {1 index /FID ne {def} {pop pop} ifelse} forall
+  /Encoding WinAnsiEncoding def
+  currentdict
+  end
+/Font2 exch definefont pop
+%%IncludeResource: font Helvetica-Oblique
+/Helvetica-Oblique findfont
+dup length dict begin
+  {1 index /FID ne {def} {pop pop} ifelse} forall
+  /Encoding WinAnsiEncoding def
+  currentdict
+  end
+/Font3 exch definefont pop
+%%IncludeResource: font Helvetica-BoldOblique
+/Helvetica-BoldOblique findfont
+dup length dict begin
+  {1 index /FID ne {def} {pop pop} ifelse} forall
+  /Encoding WinAnsiEncoding def
+  currentdict
+  end
+/Font4 exch definefont pop
+%%IncludeResource: font Symbol
+/Symbol findfont
+dup length dict begin
+  {1 index /FID ne {def} {pop pop} ifelse} forall
+  currentdict
+  end
+/Font5 exch definefont pop
+%%EndProlog
+%%Page: 1 1
+bp
+0.00 324.00 324.00 648.00 cl
+/bg { 1 1 0.7020 srgb } def
+np
+ 162.00 569.04 m
+0 -178.03 l
+89.01 89.01 l
+cp p2
+np
+ 251.01 480.02 m
+-178.02 0 l
+89.01 -89.01 l
+cp p2
+0.5529 0.8275 0.7804 srgb
+4.02 setlinewidth
+[] 0 setdash
+1 setlinecap
+1 setlinejoin
+10.00 setmiterlimit
+np
+162.00 569.04 m
+-89.01 -89.02 l
+o
+9.00 setlinewidth
+[] 0 setdash
+np
+162.00 569.04 m
+0 -178.03 l
+o
+3.29 setlinewidth
+[] 0 setdash
+np
+162.00 569.04 m
+89.01 -89.02 l
+o
+np
+72.99 480.02 m
+89.01 -89.01 l
+o
+np
+72.99 480.02 m
+178.02 0 l
+o
+4.65 setlinewidth
+[] 0 setdash
+np
+162.00 391.01 m
+89.01 89.01 l
+o
+/bg { 0.7451 0.7294 0.8549 srgb } def
+0.7451 0.7294 0.8549 srgb
+0.75 setlinewidth
+[] 0 setdash
+162.00 569.04 10.80 c p3
+72.99 480.02 5.60 c p3
+162.00 391.01 11.20 c p3
+251.01 480.02 6.00 c p3
+/Font1 findfont 9 s
+0 0 0 srgb
+173.13 590.92 (No contact) 0 0 t
+173.13 580.16 (\(A\)) 0 0 t
+61.86 501.91 (Self-help) 1 0 t
+61.86 491.15 (\(B\)) 1 0 t
+150.87 373.42 (Individual) 1 0 t
+150.87 362.67 (counselling) 1 0 t
+150.87 351.91 (\(C\)) 1 0 t
+262.14 462.44 (Group) 0 0 t
+262.14 451.68 (counselling) 0 0 t
+262.14 440.92 (\(D\)) 0 0 t
+/Font1 findfont 10 s
+0.5529 0.8275 0.7804 srgb
+100.16 503.82 (3) .5 0 t
+99.69 504.03 (3) .5 0 t
+99.22 503.82 (3) .5 0 t
+99.02 503.31 (3) .5 0 t
+99.22 502.80 (3) .5 0 t
+99.69 502.59 (3) .5 0 t
+100.16 502.80 (3) .5 0 t
+100.36 503.31 (3) .5 0 t
+0 0 0 srgb
+99.69 503.31 (3) .5 0 t
+0.5529 0.8275 0.7804 srgb
+162.47 441.51 (15) .5 0 t
+162.00 441.72 (15) .5 0 t
+161.53 441.51 (15) .5 0 t
+161.33 441.00 (15) .5 0 t
+161.53 440.49 (15) .5 0 t
+162.00 440.28 (15) .5 0 t
+162.47 440.49 (15) .5 0 t
+162.67 441.00 (15) .5 0 t
+0 0 0 srgb
+162.00 441.00 (15) .5 0 t
+0.5529 0.8275 0.7804 srgb
+224.78 503.72 (2) .5 0 t
+224.31 503.93 (2) .5 0 t
+223.84 503.72 (2) .5 0 t
+223.64 503.21 (2) .5 0 t
+223.84 502.71 (2) .5 0 t
+224.31 502.49 (2) .5 0 t
+224.78 502.71 (2) .5 0 t
+224.98 503.21 (2) .5 0 t
+0 0 0 srgb
+224.31 503.21 (2) .5 0 t
+0.5529 0.8275 0.7804 srgb
+135.77 414.71 (2) .5 0 t
+135.30 414.92 (2) .5 0 t
+134.82 414.71 (2) .5 0 t
+134.63 414.20 (2) .5 0 t
+134.82 413.69 (2) .5 0 t
+135.30 413.48 (2) .5 0 t
+135.77 413.69 (2) .5 0 t
+135.96 414.20 (2) .5 0 t
+0 0 0 srgb
+135.30 414.20 (2) .5 0 t
+0.5529 0.8275 0.7804 srgb
+198.08 477.02 (2) .5 0 t
+197.61 477.23 (2) .5 0 t
+197.13 477.02 (2) .5 0 t
+196.94 476.51 (2) .5 0 t
+197.13 476.00 (2) .5 0 t
+197.61 475.79 (2) .5 0 t
+198.08 476.00 (2) .5 0 t
+198.27 476.51 (2) .5 0 t
+0 0 0 srgb
+197.61 476.51 (2) .5 0 t
+0.5529 0.8275 0.7804 srgb
+224.78 450.31 (4) .5 0 t
+224.31 450.52 (4) .5 0 t
+223.84 450.31 (4) .5 0 t
+223.64 449.80 (4) .5 0 t
+223.84 449.30 (4) .5 0 t
+224.31 449.09 (4) .5 0 t
+224.78 449.30 (4) .5 0 t
+224.98 449.80 (4) .5 0 t
+0 0 0 srgb
+224.31 449.80 (4) .5 0 t
+0.00 0.00 648.00 648.00 cl
+/Font2 findfont 16 s
+0 0 0 srgb
+41.83 612.14 (A) 0 0 t
+324.00 324.00 648.00 648.00 cl
+/bg { 1 1 0.7020 srgb } def
+np
+ 441.49 557.11 m
+0 -154.17 l
+133.52 77.08 l
+cp p2
+np
+ 441.49 557.11 m
+0 -154.17 l
+133.52 77.08 l
+cp p2
+np
+ 441.49 557.11 m
+0 -154.17 l
+133.52 77.08 l
+cp p2
+np
+ 441.49 557.11 m
+0 -154.17 l
+133.52 77.08 l
+cp p2
+np
+ 441.49 557.11 m
+0 -154.17 l
+133.52 77.08 l
+cp p2
+np
+ 441.49 557.11 m
+0 -154.17 l
+133.52 77.08 l
+cp p2
+0.5529 0.8275 0.7804 srgb
+7.26 setlinewidth
+[] 0 setdash
+1 setlinecap
+1 setlinejoin
+10.00 setmiterlimit
+np
+441.49 557.11 m
+0 -154.17 l
+o
+9.00 setlinewidth
+[] 0 setdash
+np
+441.49 557.11 m
+133.52 -77.09 l
+o
+6.36 setlinewidth
+[] 0 setdash
+np
+441.49 402.94 m
+133.52 77.08 l
+o
+/bg { 0.7451 0.7294 0.8549 srgb } def
+0.7451 0.7294 0.8549 srgb
+0.75 setlinewidth
+[] 0 setdash
+441.49 557.11 11.20 c p3
+441.49 402.94 5.60 c p3
+575.01 480.02 9.52 c p3
+/Font1 findfont 9 s
+0 0 0 srgb
+430.37 579.00 (Control) 1 0 t
+430.37 568.24 (\(A\)) 1 0 t
+402.86 385.35 (Aspir) 0 ta
+0.135 (in) tb gr
+430.37 374.59 (\(B\)) 1 0 t
+586.14 462.44 (Aspir) 0 ta
+0.135 (in+) tb gr
+586.14 451.68 (Dip) 0 ta
+-0.270 (yr) tb
+0.135 (idamole) tb gr
+586.14 440.92 (\(C\)) 0 0 t
+/Font1 findfont 10 s
+0.5529 0.8275 0.7804 srgb
+441.96 477.11 (13) .5 0 t
+441.49 477.32 (13) .5 0 t
+441.02 477.11 (13) .5 0 t
+440.83 476.60 (13) .5 0 t
+441.02 476.10 (13) .5 0 t
+441.49 475.89 (13) .5 0 t
+441.96 476.10 (13) .5 0 t
+442.16 476.60 (13) .5 0 t
+0 0 0 srgb
+441.49 476.60 (13) .5 0 t
+0.5529 0.8275 0.7804 srgb
+508.72 515.66 (20) .5 0 t
+508.25 515.87 (20) .5 0 t
+507.78 515.66 (20) .5 0 t
+507.59 515.15 (20) .5 0 t
+507.78 514.64 (20) .5 0 t
+508.25 514.43 (20) .5 0 t
+508.72 514.64 (20) .5 0 t
+508.92 515.15 (20) .5 0 t
+0 0 0 srgb
+508.25 515.15 (20) .5 0 t
+0.5529 0.8275 0.7804 srgb
+508.72 438.57 (10) .5 0 t
+508.25 438.78 (10) .5 0 t
+507.78 438.57 (10) .5 0 t
+507.59 438.06 (10) .5 0 t
+507.78 437.55 (10) .5 0 t
+508.25 437.34 (10) .5 0 t
+508.72 437.55 (10) .5 0 t
+508.92 438.06 (10) .5 0 t
+0 0 0 srgb
+508.25 438.06 (10) .5 0 t
+0.00 0.00 648.00 648.00 cl
+/Font2 findfont 16 s
+0 0 0 srgb
+365.83 612.14 (B) 0 0 t
+0.00 0.00 324.00 324.00 cl
+0.5529 0.8275 0.7804 srgb
+9.00 setlinewidth
+[] 0 setdash
+1 setlinecap
+1 setlinejoin
+10.00 setmiterlimit
+np
+117.49 233.11 m
+0 -154.17 l
+o
+7.61 setlinewidth
+[] 0 setdash
+np
+117.49 233.11 m
+133.52 -77.09 l
+o
+4.30 setlinewidth
+[] 0 setdash
+np
+117.49 78.94 m
+133.52 77.08 l
+o
+/bg { 0.7451 0.7294 0.8549 srgb } def
+0.7451 0.7294 0.8549 srgb
+0.75 setlinewidth
+[] 0 setdash
+117.49 233.11 11.20 c p3
+117.49 78.94 7.68 c p3
+251.01 156.02 5.60 c p3
+/Font1 findfont 9 s
+0 0 0 srgb
+106.37 255.00 (Placebo) 1 0 t
+106.37 244.24 (\(A\)) 1 0 t
+63.35 61.35 (P) 0 ta
+-0.360 (aro) tb
+-0.270 (x) tb
+-0.270 (etine) tb gr
+106.37 50.59 (\(B\)) 1 0 t
+262.14 138.44 (Fluo) 0 ta
+-0.270 (x) tb
+-0.270 (etine) tb gr
+262.14 127.68 (\(C\)) 0 0 t
+/Font1 findfont 10 s
+0.5529 0.8275 0.7804 srgb
+117.96 153.11 (35) .5 0 t
+117.49 153.32 (35) .5 0 t
+117.02 153.11 (35) .5 0 t
+116.83 152.60 (35) .5 0 t
+117.02 152.10 (35) .5 0 t
+117.49 151.89 (35) .5 0 t
+117.96 152.10 (35) .5 0 t
+118.16 152.60 (35) .5 0 t
+0 0 0 srgb
+117.49 152.60 (35) .5 0 t
+0.5529 0.8275 0.7804 srgb
+184.72 191.66 (25) .5 0 t
+184.25 191.87 (25) .5 0 t
+183.78 191.66 (25) .5 0 t
+183.59 191.15 (25) .5 0 t
+183.78 190.64 (25) .5 0 t
+184.25 190.43 (25) .5 0 t
+184.72 190.64 (25) .5 0 t
+184.92 191.15 (25) .5 0 t
+0 0 0 srgb
+184.25 191.15 (25) .5 0 t
+0.5529 0.8275 0.7804 srgb
+184.72 114.57 (8) .5 0 t
+184.25 114.78 (8) .5 0 t
+183.78 114.57 (8) .5 0 t
+183.59 114.06 (8) .5 0 t
+183.78 113.55 (8) .5 0 t
+184.25 113.34 (8) .5 0 t
+184.72 113.55 (8) .5 0 t
+184.92 114.06 (8) .5 0 t
+0 0 0 srgb
+184.25 114.06 (8) .5 0 t
+0.00 0.00 648.00 648.00 cl
+/Font2 findfont 16 s
+0 0 0 srgb
+41.83 288.14 (C) 0 0 t
+324.00 0.00 648.00 324.00 cl
+0.5529 0.8275 0.7804 srgb
+3.90 setlinewidth
+[] 0 setdash
+1 setlinecap
+1 setlinejoin
+10.00 setmiterlimit
+np
+564.82 197.39 m
+-28.25 31.89 l
+o
+5.03 setlinewidth
+[] 0 setdash
+np
+564.82 197.39 m
+-68.09 47.00 l
+o
+6.36 setlinewidth
+[] 0 setdash
+np
+564.82 197.39 m
+-110.38 41.86 l
+o
+4.50 setlinewidth
+[] 0 setdash
+np
+564.82 197.39 m
+-145.45 17.66 l
+o
+5.03 setlinewidth
+[] 0 setdash
+np
+564.82 197.39 m
+-165.25 -20.06 l
+o
+7.12 setlinewidth
+[] 0 setdash
+np
+564.82 197.39 m
+-165.25 -62.67 l
+o
+5.51 setlinewidth
+[] 0 setdash
+np
+564.82 197.39 m
+-145.45 -100.39 l
+o
+9.00 setlinewidth
+[] 0 setdash
+np
+564.82 197.39 m
+-110.38 -124.59 l
+o
+3.18 setlinewidth
+[] 0 setdash
+np
+564.82 197.39 m
+-68.09 -129.73 l
+o
+5.03 setlinewidth
+[] 0 setdash
+np
+564.82 197.39 m
+-28.25 -114.62 l
+o
+5.51 setlinewidth
+[] 0 setdash
+np
+564.82 197.39 m
+0 -82.73 l
+o
+3.90 setlinewidth
+[] 0 setdash
+np
+564.82 197.39 m
+10.19 -41.37 l
+o
+/bg { 0.7451 0.7294 0.8549 srgb } def
+0.7451 0.7294 0.8549 srgb
+0.75 setlinewidth
+[] 0 setdash
+564.82 197.39 11.20 c p3
+536.57 229.28 5.68 c p3
+496.73 244.39 5.84 c p3
+454.44 239.25 6.08 c p3
+419.37 215.05 5.76 c p3
+399.57 177.33 5.84 c p3
+399.57 134.72 6.23 c p3
+419.37 97.00 5.92 c p3
+454.44 72.80 6.71 c p3
+496.73 67.66 5.60 c p3
+536.57 82.77 5.84 c p3
+564.82 114.66 5.92 c p3
+575.01 156.02 5.68 c p3
+/Font1 findfont 8 s
+0 0 0 srgb
+575.94 218.08 (Placebo) 0 0 t
+575.94 208.52 (\(A\)) 0 0 t
+547.69 249.97 (Bupropion SR) 0 0 t
+547.69 240.41 (\(B\)) 0 0 t
+507.86 265.08 (Citalopr) 0 ta
+-0.080 (am) tb gr
+507.86 255.51 (\(C\)) 0 0 t
+405.52 259.94 (Dulo) 0 ta
+-0.240 (x) tb
+-0.240 (etine) tb gr
+443.31 250.38 (\(D\)) 1 0 t
+362.01 235.74 (Escitalopr) 0 ta
+-0.080 (am) tb gr
+408.25 226.18 (\(E\)) 1 0 t
+351.54 198.01 (Fluo) 0 ta
+-0.240 (x) tb
+-0.240 (etine) tb gr
+388.45 188.45 (\(F\)) 1 0 t
+347.10 117.85 (Mir) 0 ta
+0.320 (tazapine) tb gr
+388.45 108.29 (\(G\)) 1 0 t
+365.11 80.13 (Nef) 0 ta
+-0.240 (az) tb
+-0.120 (odone) tb gr
+408.25 70.56 (\(H\)) 1 0 t
+405.07 55.92 (P) 0 ta
+-0.320 (aro) tb
+-0.240 (x) tb
+-0.240 (etine) tb gr
+443.31 46.36 (\(I\)) 1 0 t
+507.86 50.79 (P) 0 ta
+-0.320 (aro) tb
+-0.240 (x) tb
+-0.240 (etine CR) tb gr
+507.86 41.23 (\(J\)) 0 0 t
+547.69 65.90 (Ser) 0 ta
+0.320 (tr) tb
+-0.080 (aline) tb gr
+547.69 56.34 (\(K\)) 0 0 t
+575.94 97.79 (V) 0 ta
+-0.640 (enlaf) tb
+-0.240 (axine) tb gr
+575.94 88.23 (\(L\)) 0 0 t
+586.14 176.71 (V) 0 ta
+-0.640 (enlaf) tb
+-0.240 (axine) tb gr
+586.14 167.15 (XR \(M\)) 0 0 t
+/Font1 findfont 10 s
+0.5529 0.8275 0.7804 srgb
+551.16 210.42 (3) .5 0 t
+550.69 210.63 (3) .5 0 t
+550.22 210.42 (3) .5 0 t
+550.02 209.92 (3) .5 0 t
+550.22 209.41 (3) .5 0 t
+550.69 209.20 (3) .5 0 t
+551.16 209.41 (3) .5 0 t
+551.36 209.92 (3) .5 0 t
+0 0 0 srgb
+550.69 209.92 (3) .5 0 t
+0.5529 0.8275 0.7804 srgb
+531.25 218.05 (5) .5 0 t
+530.77 218.26 (5) .5 0 t
+530.30 218.05 (5) .5 0 t
+530.11 217.54 (5) .5 0 t
+530.30 217.04 (5) .5 0 t
+530.77 216.83 (5) .5 0 t
+531.25 217.04 (5) .5 0 t
+531.44 217.54 (5) .5 0 t
+0 0 0 srgb
+530.77 217.54 (5) .5 0 t
+0.5529 0.8275 0.7804 srgb
+510.10 215.41 (8) .5 0 t
+509.63 215.62 (8) .5 0 t
+509.15 215.41 (8) .5 0 t
+508.96 214.90 (8) .5 0 t
+509.15 214.39 (8) .5 0 t
+509.63 214.18 (8) .5 0 t
+510.10 214.39 (8) .5 0 t
+510.29 214.90 (8) .5 0 t
+0 0 0 srgb
+509.63 214.90 (8) .5 0 t
+0.5529 0.8275 0.7804 srgb
+492.57 203.21 (4) .5 0 t
+492.09 203.42 (4) .5 0 t
+491.62 203.21 (4) .5 0 t
+491.43 202.71 (4) .5 0 t
+491.62 202.20 (4) .5 0 t
+492.09 201.99 (4) .5 0 t
+492.57 202.20 (4) .5 0 t
+492.76 202.71 (4) .5 0 t
+0 0 0 srgb
+492.09 202.71 (4) .5 0 t
+0.5529 0.8275 0.7804 srgb
+482.67 184.52 (5) .5 0 t
+482.20 184.73 (5) .5 0 t
+481.72 184.52 (5) .5 0 t
+481.53 184.01 (5) .5 0 t
+481.72 183.51 (5) .5 0 t
+482.20 183.30 (5) .5 0 t
+482.67 183.51 (5) .5 0 t
+482.86 184.01 (5) .5 0 t
+0 0 0 srgb
+482.20 184.01 (5) .5 0 t
+0.5529 0.8275 0.7804 srgb
+482.67 163.14 (10) .5 0 t
+482.20 163.35 (10) .5 0 t
+481.72 163.14 (10) .5 0 t
+481.53 162.64 (10) .5 0 t
+481.72 162.13 (10) .5 0 t
+482.20 161.92 (10) .5 0 t
+482.67 162.13 (10) .5 0 t
+482.86 162.64 (10) .5 0 t
+0 0 0 srgb
+482.20 162.64 (10) .5 0 t
+0.5529 0.8275 0.7804 srgb
+492.57 144.28 (6) .5 0 t
+492.09 144.49 (6) .5 0 t
+491.62 144.28 (6) .5 0 t
+491.43 143.77 (6) .5 0 t
+491.62 143.27 (6) .5 0 t
+492.09 143.06 (6) .5 0 t
+492.57 143.27 (6) .5 0 t
+492.76 143.77 (6) .5 0 t
+0 0 0 srgb
+492.09 143.77 (6) .5 0 t
+0.5529 0.8275 0.7804 srgb
+510.10 132.18 (16) .5 0 t
+509.63 132.39 (16) .5 0 t
+509.15 132.18 (16) .5 0 t
+508.96 131.67 (16) .5 0 t
+509.15 131.17 (16) .5 0 t
+509.63 130.95 (16) .5 0 t
+510.10 131.17 (16) .5 0 t
+510.29 131.67 (16) .5 0 t
+0 0 0 srgb
+509.63 131.67 (16) .5 0 t
+0.5529 0.8275 0.7804 srgb
+531.25 129.52 (2) .5 0 t
+530.77 129.73 (2) .5 0 t
+530.30 129.52 (2) .5 0 t
+530.11 129.01 (2) .5 0 t
+530.30 128.50 (2) .5 0 t
+530.77 128.29 (2) .5 0 t
+531.25 128.50 (2) .5 0 t
+531.44 129.01 (2) .5 0 t
+0 0 0 srgb
+530.77 129.01 (2) .5 0 t
+0.5529 0.8275 0.7804 srgb
+551.16 137.24 (5) .5 0 t
+550.69 137.45 (5) .5 0 t
+550.22 137.24 (5) .5 0 t
+550.02 136.73 (5) .5 0 t
+550.22 136.23 (5) .5 0 t
+550.69 136.02 (5) .5 0 t
+551.16 136.23 (5) .5 0 t
+551.36 136.73 (5) .5 0 t
+0 0 0 srgb
+550.69 136.73 (5) .5 0 t
+0.5529 0.8275 0.7804 srgb
+565.29 153.11 (6) .5 0 t
+564.82 153.32 (6) .5 0 t
+564.35 153.11 (6) .5 0 t
+564.15 152.60 (6) .5 0 t
+564.35 152.10 (6) .5 0 t
+564.82 151.89 (6) .5 0 t
+565.29 152.10 (6) .5 0 t
+565.48 152.60 (6) .5 0 t
+0 0 0 srgb
+564.82 152.60 (6) .5 0 t
+0.5529 0.8275 0.7804 srgb
+570.39 173.79 (3) .5 0 t
+569.92 174.01 (3) .5 0 t
+569.44 173.79 (3) .5 0 t
+569.25 173.29 (3) .5 0 t
+569.44 172.78 (3) .5 0 t
+569.92 172.57 (3) .5 0 t
+570.39 172.78 (3) .5 0 t
+570.58 173.29 (3) .5 0 t
+0 0 0 srgb
+569.92 173.29 (3) .5 0 t
+0.00 0.00 648.00 648.00 cl
+/Font2 findfont 16 s
+0 0 0 srgb
+365.83 288.14 (D) 0 0 t
+ep
+%%Trailer
+%%Pages: 1
+%%EOF

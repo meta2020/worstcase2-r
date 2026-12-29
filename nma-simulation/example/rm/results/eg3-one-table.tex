@@ -1,0 +1,23 @@
+\begin{table}[!h]
+\centering
+\caption{\label{tab:eg3-single}Example 3 (star-shaped NMA): worst-case bounds when the marginal publication probability of one design is lowered and that of the other design is fixed at 1. Common $\tau$ by ML, $K=2000$. $\max|b|$: worst-case bound of the asymptotic bias ($\min b=-\max b$); WCB: bias-adjusted range [estimate $-\max b$, estimate $-\min b$] (log odds ratio).}
+\centering
+\fontsize{8}{10}\selectfont
+\begin{tabular}[t]{lcccccc}
+\toprule
+\multicolumn{1}{c}{ } & \multicolumn{2}{c}{$\theta^{AG}$ (estimate 0.447)} & \multicolumn{2}{c}{$\theta^{AI}$ (estimate 0.550)} & \multicolumn{2}{c}{$\theta^{GI}$ (estimate 0.102)} \\
+\cmidrule(l{3pt}r{3pt}){2-3} \cmidrule(l{3pt}r{3pt}){4-5} \cmidrule(l{3pt}r{3pt}){6-7}
+ & $\max|b|$ & WCB & $\max|b|$ & WCB & $\max|b|$ & WCB\\
+\midrule
+$p_{AG}=0.8$ & 0.071 & {}[0.376, 0.518] & 0.000 & {}[0.550, 0.550] & 0.071 & {}[0.031, 0.173]\\
+$p_{AG}=0.6$ & 0.131 & {}[0.317, 0.578] & 0.000 & {}[0.550, 0.550] & 0.131 & {}[-0.028, 0.233]\\
+$p_{AG}=0.4$ & 0.196 & {}[0.251, 0.643] & 0.000 & {}[0.550, 0.550] & 0.196 & {}[-0.094, 0.298]\\
+$p_{AG}=0.2$ & 0.284 & {}[0.163, 0.732] & 0.000 & {}[0.550, 0.550] & 0.284 & {}[-0.182, 0.386]\\
+\addlinespace
+$p_{AI}=0.8$ & 0.000 & {}[0.447, 0.447] & 0.083 & {}[0.467, 0.633] & 0.083 & {}[0.019, 0.185]\\
+$p_{AI}=0.6$ & 0.000 & {}[0.447, 0.447] & 0.153 & {}[0.397, 0.702] & 0.153 & {}[-0.050, 0.255]\\
+$p_{AI}=0.4$ & 0.000 & {}[0.447, 0.447] & 0.229 & {}[0.321, 0.779] & 0.229 & {}[-0.127, 0.331]\\
+$p_{AI}=0.2$ & 0.000 & {}[0.447, 0.447] & 0.332 & {}[0.218, 0.881] & 0.332 & {}[-0.230, 0.434]\\
+\bottomrule
+\end{tabular}
+\end{table}

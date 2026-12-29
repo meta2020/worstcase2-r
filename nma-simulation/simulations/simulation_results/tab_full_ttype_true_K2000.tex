@@ -1,0 +1,36 @@
+\begin{table}[!h]
+\centering
+\caption{\label{tab:sim-full-ttype-true}Simulation results of full NMA under $t$-type selection process with true $\tau$ and $K=2000$ random samples}
+\centering
+\resizebox{\ifdim\width>\linewidth\linewidth\else\width\fi}{!}{
+\fontsize{8}{10}\selectfont
+\begin{tabular}[t]{rrrrrrrrrrrrrrrrrrr}
+\toprule
+\multicolumn{5}{c}{ } & \multicolumn{4}{c}{$\theta^{AB}$} & \multicolumn{4}{c}{$\theta^{AC}$} & \multicolumn{4}{c}{$\theta^{BC}$} & \multicolumn{2}{c}{ } \\
+\cmidrule(l{3pt}r{3pt}){6-9} \cmidrule(l{3pt}r{3pt}){10-13} \cmidrule(l{3pt}r{3pt}){14-17}
+No. & $S_d$ & $\beta_1$ & $\tau$ & Effect & PB & Naive CP & CP & Width & PB & Naive CP & CP & Width & PB & Naive CP & CP & Width & Valid & MSP\\
+\midrule
+1 & 10 & 0.5 & 0.2 & E1 & 0.095 & 90.0 & 96.5 & 0.625 & 0.146 & 77.7 & 91.3 & 0.624 & 0.050 & 94.7 & 98.3 & 0.632 & 990 & 0.602\\
+2 & 10 & 0.5 & 0.5 & E1 & 0.189 & 82.5 & 94.7 & 0.966 & 0.291 & 61.5 & 85.2 & 0.967 & 0.102 & 93.2 & 98.1 & 0.968 & 994 & 0.600\\
+3 & 10 & 0.5 & 0.2 & E0 & 0.098 & 89.5 & 97.2 & 0.643 & 0.159 & 73.5 & 89.5 & 0.640 & 0.061 & 92.7 & 98.5 & 0.643 & 993 & 0.603\\
+4 & 10 & 0.5 & 0.5 & E0 & 0.203 & 82.7 & 94.3 & 0.979 & 0.305 & 62.4 & 84.4 & 0.977 & 0.102 & 92.8 & 97.6 & 0.982 & 992 & 0.601\\
+5 & 10 & 3.0 & 0.2 & E1 & 0.164 & 75.7 & 91.5 & 0.618 & 0.256 & 36.7 & 69.0 & 0.618 & 0.093 & 91.8 & 97.9 & 0.631 & 995 & 0.599\\
+6 & 10 & 3.0 & 0.5 & E1 & 0.291 & 64.9 & 87.3 & 0.958 & 0.451 & 19.6 & 55.2 & 0.959 & 0.161 & 89.2 & 97.9 & 0.968 & 992 & 0.600\\
+7 & 10 & 3.0 & 0.2 & E0 & 0.200 & 63.9 & 87.3 & 0.644 & 0.309 & 21.0 & 54.1 & 0.647 & 0.109 & 87.1 & 96.0 & 0.646 & 995 & 0.601\\
+8 & 10 & 3.0 & 0.5 & E0 & 0.304 & 60.2 & 87.1 & 0.971 & 0.477 & 16.1 & 51.4 & 0.965 & 0.173 & 86.1 & 95.4 & 0.967 & 993 & 0.606\\
+\addlinespace
+9 & 25 & 0.5 & 0.2 & E1 & 0.094 & 74.3 & 100.0 & 0.648 & 0.144 & 47.9 & 99.0 & 0.643 & 0.050 & 90.9 & 100.0 & 0.653 & 1000 & 0.597\\
+10 & 25 & 0.5 & 0.5 & E1 & 0.183 & 61.5 & 99.3 & 0.998 & 0.288 & 22.7 & 95.8 & 0.993 & 0.105 & 86.3 & 100.0 & 1.005 & 1000 & 0.599\\
+11 & 25 & 0.5 & 0.2 & E0 & 0.103 & 72.4 & 99.7 & 0.660 & 0.158 & 43.9 & 98.0 & 0.659 & 0.056 & 90.2 & 100.0 & 0.661 & 1000 & 0.601\\
+12 & 25 & 0.5 & 0.5 & E0 & 0.196 & 59.0 & 99.3 & 1.007 & 0.304 & 18.3 & 96.6 & 1.015 & 0.107 & 86.3 & 100.0 & 1.006 & 1000 & 0.598\\
+13 & 25 & 3.0 & 0.2 & E1 & 0.158 & 38.0 & 98.4 & 0.628 & 0.250 & 2.7 & 82.2 & 0.623 & 0.092 & 78.8 & 99.9 & 0.640 & 1000 & 0.601\\
+14 & 25 & 3.0 & 0.5 & E1 & 0.288 & 19.3 & 97.5 & 0.990 & 0.443 & 0.0 & 67.5 & 0.985 & 0.156 & 74.8 & 99.9 & 0.995 & 1000 & 0.600\\
+15 & 25 & 3.0 & 0.2 & E0 & 0.199 & 17.8 & 96.1 & 0.656 & 0.304 & 0.3 & 65.3 & 0.659 & 0.105 & 73.4 & 99.9 & 0.657 & 1000 & 0.601\\
+16 & 25 & 3.0 & 0.5 & E0 & 0.310 & 12.2 & 96.8 & 1.009 & 0.479 & 0.1 & 57.8 & 1.008 & 0.169 & 70.8 & 99.9 & 1.006 & 1000 & 0.601\\
+\bottomrule
+\end{tabular}}
+\par\vspace{4pt}
+\begin{minipage}{\linewidth}\footnotesize
+\textit{Note:} $S_d$: population studies per design; PB: publication bias of the MLE; Naive CP: coverage (\%) of the naive 95\% CI; CP and Width: coverage (\%) and mean width of the WCB; Valid: number of valid replicates out of 1000; MSP: marginal selection probability, the mean proportion of published studies.
+\end{minipage}
+\end{table}
